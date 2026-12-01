@@ -496,7 +496,7 @@ You can also set `DOTNET_INSTALL_DIR` to a value based on runtime variables, suc
 >   NUGET_PACKAGES: D:\nuget\packages
 > ```
 >
-> .NET versions preinstalled on the runner under `C:\Program Files\dotnet` are not reused from this location, so the requested version is always downloaded.
+> With this setting, .NET versions preinstalled in `C:\Program Files\dotnet` are not used, so each requested version is downloaded. If the version you need is already preinstalled on the runner image, the default location may be faster.
 
 ## Recommended permissions
 
